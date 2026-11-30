@@ -140,6 +140,32 @@ main,
   padding-right: var(--margin);
 }
 
+/* Password screen. While locked, only the form shows.
+   See js/gate.js. */
+.is-locked body > *:not(.gate) { display: none !important; }
+.gate {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--s3);
+  width: min(100% - 2 * var(--margin), 20rem);
+  margin: 0 auto;
+}
+.gate label { font-size: var(--fs-title); font-weight: 600; }
+.gate input {
+  font: inherit;
+  color: var(--fg);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--muted);
+  border-radius: 0;
+  padding: var(--s2) 0;
+  outline: none;
+}
+.gate input:focus { border-color: var(--fg); }
+.gate-error { min-height: 1.6em; margin: 0; font-size: var(--fs-label); color: var(--mark); }
+
 /* ============================================
    3. Header
    Sits on the same columns as the work, so the
