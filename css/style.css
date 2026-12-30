@@ -362,6 +362,7 @@ main {
   grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
   column-gap: var(--gutter);
   row-gap: var(--row-gap);
+  align-items: start;          /* cards are buttons, which center their content when stretched */
 }
 
 .grid-empty {
